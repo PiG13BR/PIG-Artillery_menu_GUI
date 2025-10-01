@@ -1,17 +1,6 @@
-#include "ui\defines.hpp"
-#include "ui\menu_arty.hpp"
+#include "Arty_Menu\ui\controls_define.hpp"
 
 class cfgFunctions 
 {
-	class PIG
-	{
-		class function
-		{
-			file = "functions";
-
-			class fetchArtyInfo {};
-			class fireArty {};
-			class getArtilleryRanges {};
-		}
-	}
+	#include "Arty_Menu\Functions.cpp"
 }
